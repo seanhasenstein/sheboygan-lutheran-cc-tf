@@ -41,8 +41,8 @@ export type AthleteResult = {
   mileThreeSplit?: number;
   place: number;
   hasLettered: boolean;
-  status: RaceStatus;
-  team: Team;
+  status: RaceStatus | null;
+  team: Team | null;
   createdAt: Date;
   updatedAt: Date;
 };
